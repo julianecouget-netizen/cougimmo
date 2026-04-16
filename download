@@ -1,0 +1,16 @@
+# Base de données SQLite (dev local — aucune installation requise)
+DATABASE_URL="file:./dev.db"
+
+# Base de données PostgreSQL (production sur Render.com)
+# DATABASE_URL="postgresql://user:password@host:5432/cougimmo?sslmode=require"
+
+# NextAuth (obligatoire)
+NEXTAUTH_SECRET="change-this-to-any-long-random-string"
+NEXTAUTH_URL="http://localhost:3000"
+
+# Email Resend (optionnel — pour l'envoi de quittances/avis)
+RESEND_API_KEY=""
+EMAIL_FROM="CougImmo <noreply@cougimmo.fr>"
+
+# App
+NEXT_PUBLIC_APP_URL="http://localhost:3000"

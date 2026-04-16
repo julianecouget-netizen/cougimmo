@@ -1,0 +1,12 @@
+import { getProperty } from "@/lib/dal"
+import { notFound } from "next/navigation"
+import { getServerSession } from "next-auth"
+import { authOptions } from "@/lib/auth"
+import { PropertyDetailClient } from "./PropertyDetailClient"
+
+export default async function PropertyDetailPage({ params }: { params: { id: string } }) {
+  const session = await getServerSession(authOptions)
+  const property = await getProperty(params.id)
+  if (!property) notFound()
+  return <PropertyDetailClient property={property} userRole={(session?.user as any)?.role} />
+}
