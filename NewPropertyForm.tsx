@@ -40,7 +40,7 @@ export default function LoginPage() {
       <div className="hidden lg:flex lg:w-1/2 flex-col justify-between p-12"
         style={{ background: "var(--navy)" }}>
         <div>
-          <div className="sidebar-logo text-3xl">Coug<span>Immo</span></div>
+          <div className="sidebar-logo text-3xl">Juliane</div>
           <p className="text-slate-400 text-sm mt-2">Gestion de patrimoine immobilier</p>
         </div>
         <div className="space-y-6">
@@ -62,7 +62,7 @@ export default function LoginPage() {
             ))}
           </div>
         </div>
-        <p className="text-slate-600 text-xs">© 2024 CougImmo. Tous droits réservés.</p>
+        <p className="text-slate-600 text-xs">© 2024 Juliane. Tous droits réservés.</p>
       </div>
 
       {/* Right panel — form */}
@@ -70,7 +70,7 @@ export default function LoginPage() {
         <div className="w-full max-w-sm">
           <div className="lg:hidden mb-8">
             <div className="sidebar-logo text-2xl" style={{ fontFamily: "var(--font-display)" }}>
-              Coug<span className="text-amber-600">Immo</span>
+              Juliane
             </div>
           </div>
 

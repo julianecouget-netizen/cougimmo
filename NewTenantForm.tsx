@@ -3,7 +3,7 @@ import "./globals.css"
 import { AuthProvider } from "@/components/layout/AuthProvider"
 
 export const metadata: Metadata = {
-  title: "CougImmo — Gestion de patrimoine",
+  title: "Juliane — Gestion de patrimoine",
   description: "CRM de gestion immobilière multi-entités",
 }
 
